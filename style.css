@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    background: #fff;
+    font-family: "Heebo", sans-serif;
+}
+
+.container {
+    width: 858px;
+    margin: 0 auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+    padding: 20px 60px 0 0;
+}
+
+.nav a {
+    padding: 10px;
+    color: #000;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 150px 0 100px;
+}
+
+.about-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 150px;
+}
+
+.about-info {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.about-info h1 {
+    margin: 0;
+    font-size: 44px;
+    color: #21243D;
+}
+
+.about-info p {
+    margin: 0;
+    font-size: 16px;
+    color: #21243D;
+}
+
+.about-info a {
+    align-self: flex-start;
+    padding: 15px 40px;
+    background: #ff6464;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about-avatar {
+    align-self: flex-start;
+    width: 243px;
+    height: 243px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.about-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* .avatar-background {
+    align-self: flex-start;
+    width: 243px;
+    height: 243px;
+    top: 20px;
+    right: 20px;
+    position: absolute;
+    background: #EDF7FA;
+    border-radius: 50%;
+} */
+
+.news {
+    display: flex;
+    flex-wrap: wrap;
+    background: #EDF7FA;
+    padding: 0 0 30px ;
+}
+
+.news-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.news-nav h2 {
+    color: #21243D;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.news-nav a {
+    color: #00A8CC;
+    font-size: 16px;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+.news-posts {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.news-posts h5 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.news-post {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 25px 25px 35px;
+    color: #21243D;
+    border-radius: 10px;
+}
+
+.news-post p {
+    font-size: 16px;
+}
+
+.news-date {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 30px;
+}
+
+.separator {
+    border-left: 1px solid #000;
+    height: 20px;
+}
+
